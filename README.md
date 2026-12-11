@@ -16,12 +16,18 @@ Zero-token slash command: returns links to the **Show Up Today** adaptive traini
 
 ## Install
 
-From this directory (local path):
+From GitHub (recommended):
 
 ```bash
-hermes plugins install file:///root/hermes-plugin-show-up-today --enable
-# or from another machine after cloning:
-# hermes plugins install file://$PWD --enable
+hermes plugins install pyrahmania/hermes-plugin-show-up-today --enable
+# or:
+hermes plugins install https://github.com/pyrahmania/hermes-plugin-show-up-today --enable
+```
+
+From a local checkout:
+
+```bash
+hermes plugins install file://$PWD --enable
 ```
 
 Then reload the gateway so Telegram picks up the command menu:
