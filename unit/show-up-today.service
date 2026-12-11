@@ -1,0 +1,15 @@
+[Unit]
+Description=Show Up Today gym web app
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root/Show-Up-Today
+ExecStart=/usr/bin/python3 /root/Show-Up-Today/serve.py
+Restart=always
+RestartSec=3
+Environment=PORT=8765
+User=root
+
+[Install]
+WantedBy=multi-user.target

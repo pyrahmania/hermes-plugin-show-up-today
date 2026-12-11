@@ -1,0 +1,24 @@
+name: show-up-today
+version: 1.0.0
+description: "Telegram/CLI /gym command — open Show Up Today workout links (app + progress)."
+author: "Pyrah / Hermes"
+homepage: "https://github.com/nousresearch/hermes-agent"
+provides_commands:
+  - gym
+config_schema:
+  base_url:
+    type: str
+    description: "Public base URL for the Show Up Today app (no trailing slash)."
+    default: "http://127.0.0.1:8765"
+  app_path:
+    type: str
+    description: "Path to app root (index)."
+    default: "/"
+  progress_path:
+    type: str
+    description: "Path to progress dashboard."
+    default: "/progress.html"
+  title:
+    type: str
+    description: "Title line returned by /gym."
+    default: "Show Up Today"
